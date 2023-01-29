@@ -1,4 +1,4 @@
-### | [ Next: Winsert Structure Overview ⯈ ](#)
+**| [ Next: Winsert Structure Overview ⯈ ](#)**
 
 ***
 
@@ -20,4 +20,4 @@ When a Winsert is installed on the user's device, it is given a unique ID. This 
 
 ***
 
-### | [ Next: Winsert Structure Overview ⯈ ](#)
+**| [ Next: Winsert Structure Overview ⯈ ](#)**
