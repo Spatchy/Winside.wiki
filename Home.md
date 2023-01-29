@@ -1,13 +1,13 @@
 ![Banner](https://user-images.githubusercontent.com/17989046/214135945-622ca268-da63-4f77-9649-b3c34f800d25.png)
 Winside is an app for Windows, powered by Electron, that allows practically any web content to be turned into a useful native-feeling sidebar. Winside uses applets called [Winserts](https://github.com/Spatchy/Winserts) to load pages and modify them with custom JavaScript and CSS so they're perfect for viewing and using in a sidebar formfactor. Winside also provides a useful API to unlock more power from your favourite online services.
 # Table of Contents
-1. [What Winside Can Do](https://github.com/Spatchy/Winside/wiki/Home#what-winside-can-do)
-2. [Getting Started](https://github.com/Spatchy/Winside/wiki/Home#getting-started)
-3. [What is a Winsert](https://github.com/Spatchy/Winside/wiki/Home#what-is-a-winsert)
-4. [Request a Feature](https://github.com/Spatchy/Winside/wiki/Home#request-a-feature)
-5. [Report a Bug](https://github.com/Spatchy/Winside/wiki/Home#report-a-bug)
-6. [Contribute to Winside](https://github.com/Spatchy/Winside/wiki/Home#contribute-to-winside)
-7. [More Information](https://github.com/Spatchy/Winside/wiki/Home#more-information)
+1. [What Winside Can Do](https://github.com/Spatchy/Winside/wiki/#what-winside-can-do)
+2. [Getting Started](https://github.com/Spatchy/Winside/wiki/#getting-started)
+3. [What is a Winsert](https://github.com/Spatchy/Winside/wiki/#what-is-a-winsert)
+4. [Request a Feature](https://github.com/Spatchy/Winside/wiki/#request-a-feature)
+5. [Report a Bug](https://github.com/Spatchy/Winside/wiki/#report-a-bug)
+6. [Contribute to Winside](https://github.com/Spatchy/Winside/wiki/#contribute-to-winside)
+7. [More Information](https://github.com/Spatchy/Winside/wiki/#more-information)
 
 # What Winside Can Do
 Winside is capable of displaying practically anything a regular web browser can, but what it displays is based on the the Winsert currently being used. Anyone can create a Winsert to use themselves or share with others on the [official Winserts repository](https://github.com/Spatchy/Winserts) (or by other means). A Winsert can be a tool designed especially for use with Winside or a website designed for regular use with a browser that is modified on the fly for use in the Winside sidebar.
