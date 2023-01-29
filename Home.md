@@ -1,5 +1,7 @@
 ![Banner](https://user-images.githubusercontent.com/17989046/214135945-622ca268-da63-4f77-9649-b3c34f800d25.png)
+
 Winside is an app for Windows, powered by Electron, that allows practically any web content to be turned into a useful native-feeling sidebar. Winside uses applets called [Winserts](https://github.com/Spatchy/Winserts) to load pages and modify them with custom JavaScript and CSS so they're perfect for viewing and using in a sidebar formfactor. Winside also provides a useful API to unlock more power from your favourite online services.
+
 # Table of Contents
 1. [What Winside Can Do](https://github.com/Spatchy/Winside/wiki/#what-winside-can-do)
 2. [Getting Started](https://github.com/Spatchy/Winside/wiki/#getting-started)
@@ -13,7 +15,9 @@ Winside is an app for Windows, powered by Electron, that allows practically any 
 Winside is capable of displaying practically anything a regular web browser can, but what it displays is based on the the Winsert currently being used. Anyone can create a Winsert to use themselves or share with others on the [official Winserts repository](https://github.com/Spatchy/Winserts) (or by other means). A Winsert can be a tool designed especially for use with Winside or a website designed for regular use with a browser that is modified on the fly for use in the Winside sidebar.
 
 # Getting Started
-Winside is currently in developer preview. This means there is no executable for public use yet. Instead, you must launch Winside through NPM by cloning the repository, switching to the latest release branch and running `npm install` and `npm run start`.
+Winside is currently in developer preview. This means there is no executable for public use yet. Instead, you must launch Winside through NPM by cloning the repository, switching to the latest release branch and running `npm install` and `npm run start`. If everything works successfully, the first time setup Winsert should be installed and launch automatically:
+<img width="1248" alt="image" src="https://user-images.githubusercontent.com/17989046/215338479-b923083d-7ec7-48e5-a960-a82664813e75.png">
+
 
 # What is a Winsert
 A Winsert is essentially an applet for Winside that tells Winside what to display in the sidebar. Winserts can be installed through the Winside settings window and then launched with a shortcut or any other method usually used for launching a program or app in Windows. If you wish to create your own Winsert, start by looking at the [Winsert development guide]().
