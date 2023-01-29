@@ -20,7 +20,7 @@ Winside is currently in developer preview. This means there is no executable for
 
 
 # What is a Winsert
-A Winsert is essentially an applet for Winside that tells Winside what to display in the sidebar. Winserts can be installed through the Winside settings window and then launched with a shortcut or any other method usually used for launching a program or app in Windows. If you wish to create your own Winsert, start by looking at the [Winsert development guide]().
+A Winsert is essentially an applet for Winside that tells Winside what to display in the sidebar. Winserts can be installed through the Winside settings window and then launched with a shortcut or any other method usually used for launching a program or app in Windows. If you wish to create your own Winsert, start by looking at the [Winsert development guide](https://github.com/Spatchy/Winside/wiki/Winsert-Development-Guide-Home).
 
 # Request a Feature
 If you find Winside can't do something and you think it should, you can [open an issue](https://github.com/Spatchy/Winside/issues) and your idea may be added in a future release. Don't forget to tag it with the `Feature Request` tag.
