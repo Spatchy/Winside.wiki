@@ -1,4 +1,4 @@
-**| [ Next: Winsert Structure Overview ⯈ ](#)**
+**| [Next: Winsert Structure Overview ⯈](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/)**
 
 ***
 
@@ -10,14 +10,14 @@ When a Winsert is installed on the user's device, it is given a unique ID. This 
 > **TIP:** To make debugging your Winsert easier, enable the Chromium developer tools. Open the settings window, and at the bottom of general settings enable developer options, then under the developer tab check the box "Open Chromium dev tools when sidebar is shown"
 
 # Winsert Development Guide Contents
-1. [Winsert Structure Overview](#)
-2. [The Manifest File](#)
-3. [Injectable Content Overview](#)
-4. [Winside API Reference](#)
-5. [Expose Addons Reference](#)
-6. [Bundling, Installation and Running](#)
-7. [Distributing and Sharing](#)
+1. [Winsert Structure Overview](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/)
+2. [The Manifest File](https://github.com/Spatchy/Winside/wiki/The-Manifest-File/)
+3. [Injectable Content Overview](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview/)
+4. [Winside API Reference](https://github.com/Spatchy/Winside/wiki/Winside-API-Reference/)
+5. [Expose Addons Reference](https://github.com/Spatchy/Winside/wiki/Expose-Addons-Reference/)
+6. [Bundling, Installation and Running](https://github.com/Spatchy/Winside/wiki/Bundling-Installation-and-Running/)
+7. [Distributing and Sharing](https://github.com/Spatchy/Winside/wiki/Distributing-and-Sharing/)
 
 ***
 
-**| [ Next: Winsert Structure Overview ⯈ ](#)**
+**| [ Next: Winsert Structure Overview ⯈ ](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/)**
