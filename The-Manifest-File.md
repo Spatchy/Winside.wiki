@@ -1,4 +1,4 @@
-[⯇Previous: Winsert Structure Overview](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/) | [Next: Injectable Content Overview⯈](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview)
+**[⯇Previous: Winsert Structure Overview](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/) | [Next: Injectable Content Overview⯈](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview)**
 
 ***
 
@@ -125,4 +125,4 @@ Currently the only other acceptable option to put in this array is `"winsideAsse
 
 ***
 
-[⯇Previous: Winsert Structure Overview](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/) | [Next: Injectable Content Overview⯈](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview)
+**[⯇Previous: Winsert Structure Overview](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/) | [Next: Injectable Content Overview⯈](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview)**
