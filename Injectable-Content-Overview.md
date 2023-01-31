@@ -1,4 +1,4 @@
-[⯇Previous: The Manifest File](https://github.com/Spatchy/Winside/wiki/The-Manifest-File/) | [Next: Winside API Reference⯈](https://github.com/Spatchy/Winside/wiki/Winside-API-Reference)
+**[⯇Previous: The Manifest File](https://github.com/Spatchy/Winside/wiki/The-Manifest-File/) | [Next: Winside API Reference⯈](https://github.com/Spatchy/Winside/wiki/Winside-API-Reference)**
 
 ***
 
@@ -28,4 +28,4 @@ See the [Expose Addons Reference](https://github.com/Spatchy/Winside/wiki/Expose
 
 ***
 
-[⯇Previous: The Manifest File](https://github.com/Spatchy/Winside/wiki/The-Manifest-File/) | [Next: Winside API Reference⯈](https://github.com/Spatchy/Winside/wiki/Winside-API-Reference)
+**[⯇Previous: The Manifest File](https://github.com/Spatchy/Winside/wiki/The-Manifest-File/) | [Next: Winside API Reference⯈](https://github.com/Spatchy/Winside/wiki/Winside-API-Reference)**
