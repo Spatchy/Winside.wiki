@@ -11,11 +11,20 @@ There is nothing special about the CSS used in Winside compared to how it would 
 > **Hint:** If you are attempting to modify an existing page, it will be useful to know the class and ID names used by that page. You can find out this information in the Elements tab of the dev tools in both Winside and your web browser.
 
 # JavaScript payloads
-Unlike the CSS Stylesheets, the JavaScript payloads injected by Winside do have some special behaviour.
-### Winside API
-The first of these behaviours is the the Winside API. 
+JavaScript payloads can be used to control elements on the page, perform operations and do anything else you would normally do with JavaScript when developing a regular web page. However, unlike the CSS Stylesheets, the JavaScript payloads injected by Winside do have some special behaviour. These are as follows:
 
-See the [Winside API Reference](https://github.com/Spatchy/Winside/wiki/Winside-API-Reference/) for a full breakdown of API features.
+### Winside Variables
+These are variables that are exposed on the `window.Winside.vars` object. Currently the only one is `winsertId`. More variables will be exposed in the future, along with uses for the `WinsertId` variable.
+
+### Winside API
+The first of these behaviours is the the Winside API. This exposes functions on the `window.WinsideAPI` object that communicate with the Winside main process. This allows Winserts to do various things that a web page would not normally be able to do but still in a secure manner, controlled by Winside.
+
+See the [Winside API Reference](https://github.com/Spatchy/Winside/wiki/Winside-API-Reference/) for a full breakdown of API features and how to use them.
+
+### Expose Addons
+This is special data exposed on the `window.Winside.addons` object. You likely do not need this data.
+
+See the [Expose Addons Reference](https://github.com/Spatchy/Winside/wiki/Expose-Addons-Reference/) for a full breakdown of this feature and how to use it.
 
 ***
 
