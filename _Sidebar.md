@@ -1,6 +1,6 @@
 * ### [**Home**](https://github.com/Spatchy/Winside/wiki)
 * ### [**Changelog**](https://github.com/Spatchy/Winside/wiki/Changelog)
-* ### [**Winsert Developer Guide**](https://github.com/Spatchy/Winside/wiki/Winsert-Developer-Guide-Home)
+* ### [**Winsert Developer Guide**](https://github.com/Spatchy/Winside/wiki/Winsert-Development-Guide-Home)
   * ### [**Winsert Structure Overview**](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/)
   * ### [**The Manifest File**](https://github.com/Spatchy/Winside/wiki/The-Manifest-File/)
   * ### [**Injectable Content Overview**](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview/)
