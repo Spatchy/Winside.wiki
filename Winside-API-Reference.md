@@ -1,3 +1,7 @@
+**[⯇Previous: Injectable Content Overview](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview/) | [Next: Expose Addons Reference⯈](https://github.com/Spatchy/Winside/wiki/Expose-Addons-Reference)**
+
+***
+
 # Winside API Overview
 The Winside API is a collection of functions exposed to a Winsert on the `window.WinsertAPI` object. These functions allow for special functionality for Winserts to perform actions on a user's device outside of the Winsert's own sandbox.
 
@@ -21,3 +25,7 @@ Will open the given url in the user's default browser. (The sidebar will not be 
 * **Params:**
   * **url:** <_string_> | The URI the browser will navigate to.
 * **Returns:** _none_
+
+***
+
+**[⯇Previous: Injectable Content Overview](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview/) | [Next: Expose Addons Reference⯈](https://github.com/Spatchy/Winside/wiki/Expose-Addons-Reference)**
