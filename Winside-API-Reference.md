@@ -3,7 +3,7 @@ The Winside API is a collection of functions exposed to a Winsert on the `window
 
 # Reference
 
-### closeSidebar
+### closeSidebar ![Introduced:2023.01](https://img.shields.io/badge/Introduced-2023.01-blue)
 `window.WinsertAPI.closeSidebar()`
 
 Will close the Active Winsert's sidebar as if the exit button was pressed.
@@ -11,7 +11,9 @@ Will close the Active Winsert's sidebar as if the exit button was pressed.
 * **Params:** _none_
 * **Returns:** _none_
 
-### openLinkInBrowser
+***
+
+### openLinkInBrowser ![Introduced:2023.01](https://img.shields.io/badge/Introduced-2023.01-blue)
 `window.WinsertAPI.openLinkInBrowser(url)`
 
 Will open the given url in the user's default browser. (The sidebar will not be closed)
