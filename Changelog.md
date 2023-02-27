@@ -1,2 +1,44 @@
+# Release 2023.02
+- Sidebar
+  - Now observes all settings
+  - New keyboard shortcut: press `Win`+`Esc` to close the sidebar at any time!
+- Settings Menu
+  - Fully implemented settings menu styling
+  - General Tab
+    - New Settings
+      - Automatically create desktop shortcut on Winsert installation
+      - Automatically create start menu shortcut on Winsert installation
+    - Removed unused buttons "Rescan Folder" and "Rebuild Datamap"
+  - Winserts Tab
+    - Added background processes list
+      - Each background process can be killed by pressing its kill button
+    - Added save shortcut button: save a shortcut to any Winsert anywhere on your system
+    - Added permissions list to each Winsert that has permissions granted
+      - Remove a permission by pressing the corresponding revoke button
+  - Developer Tab
+    - New Settings
+      - Choose whether the developer agent overrides the new Winsert agent
+      - Winsert Bundler
+        - Bundles any folder containing a `manifest.json` file into a sharable `.winsert` file
+- New permissions system
+  - Winserts must now request permission from the user before accessing certain endpoints
+- Winside API
+  - New endpoints
+    - `getAppVersion` : Get the version of Winside being used
+    - `requestPermission` : Request a specific permission from the user
+    - `keepOpeninBackground` : Keep the Winsert running in the background when the sidebar is closed
+    - `cancelKeepOpenInBackground` : cancel the effect of `keepOpeninBackground`
+    - `sendNotification` : send a notification via Windows Action Center
+- Winserts General
+  - Added support for icons!
+    - include an `icon.png` file in your bundle (recommended size 100x100 pixels)
+    - Icons will be displayed on supported shortcuts
+  - Added support for custom user agents
+    - Optionally include the `customUserAgent` field in your manifest (useful for forcing mobile layouts on some sites)
+- Bug Fixes
+  - Fixed Winsert uninstall ignoring cancel when asking for confirmation
+  - Fixed font not loading correctly via `ExposeAddons`
+
+
 # Release 2023.01
 - initial release
