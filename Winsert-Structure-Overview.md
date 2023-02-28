@@ -9,7 +9,8 @@ The typical basic Winsert source may look something like this:
 > `📁Winsert Directory`  
 >> [`📄manifest.json`](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview#manifest-file)  
 [`📄payload.js`](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview#javascript-payloads)  
-[`📄style.css`](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview#css-stylesheets)
+[`📄style.css`](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview#css-stylesheets)  
+[`🖼️icon.png`](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview#icon-)
 
 For many Winserts, these three files are enough to accomplish the desired result. However it is possible to have multiple of some of these files, and some Winserts may include other types of files for special purposes, read on if you wish to know about them.
 
@@ -32,6 +33,11 @@ CSS Stylesheets are essential if the page you are using does not scale well to a
 
 > **Hint:** When combined with JavaScript, styles can become very powerful. Try using them together to hide unnecessary elements behind a menu system to create a sleeker sidebar interface.
 
+# Icon ![Introduced:2023.02](https://img.shields.io/badge/Introduced-2023.02-blue)
+> **Note:** It is highly recommended to include this file. Any Winsert that doesn't include it from 2023.02 onwards will use the Winside icon on exported shortcuts.
+
+A Winsert can include an icon that will be displayed on its exported shortcuts. An icon represents the Winsert visually to users and will be displayed in other locations in future releases. The icon file must be named `icon.png` and is not declared in the manifest file.
+
 # HTML Document
 > **Note:** It is possible to have none or exactly one of this type of file.
 
@@ -39,3 +45,10 @@ The HTML document option is designed for those who are creating standalone Winse
 
 ***
 **[⯇Previous: Winsert Development Guide Home](https://github.com/Spatchy/Winside/wiki/Winsert-Development-Guide-Home/) | [Next: The Manifest File⯈](https://github.com/Spatchy/Winside/wiki/The-Manifest-File)**
+
+***
+<details>
+<summary><h6>Previous Versions of This Page</h6></summary>
+
+[2023.01](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/f82a484e4198e534a5b0de2889136827cb16a544)
+</details
