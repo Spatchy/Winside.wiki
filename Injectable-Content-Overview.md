@@ -11,6 +11,21 @@ There is nothing special about the CSS used in Winside compared to how it would 
 > **Hint:** If you are attempting to modify an existing page, it will be useful to know the class and ID names used by that page. You can find out this information in the Elements tab of the dev tools in both Winside and your web browser.
 
 # JavaScript payloads
+
+### Boilerplate Quickstart
+> **Note:** It is recommended you use the following wrapper around your code to ensure proper functioning of your payload. Using `async` allows you to `await` API calls.
+```javascript
+
+const init = async () => {
+  console.log(window.Winside.vars.winsertId)
+
+  // Your code here
+}
+
+if (document.readyState) init()
+else document.addEventListener("DOMContentLoaded", init)
+```
+
 JavaScript payloads can be used to control elements on the page, perform operations and do anything else you would normally do with JavaScript when developing a regular web page. However, unlike the CSS Stylesheets, the JavaScript payloads injected by Winside do have some special behaviour. These are as follows:
 
 ### Winside Variables
@@ -29,3 +44,11 @@ See the [Expose Addons Reference](https://github.com/Spatchy/Winside/wiki/Expose
 ***
 
 **[⯇Previous: The Manifest File](https://github.com/Spatchy/Winside/wiki/The-Manifest-File/) | [Next: Winside API Reference⯈](https://github.com/Spatchy/Winside/wiki/Winside-API-Reference)**
+
+***
+
+<details>
+<summary><h6>Previous Versions of This Page</h6></summary>
+
+[2023.01](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview/ee69c426477669d607f355dd04c53c1292f69e3a)
+</details>
