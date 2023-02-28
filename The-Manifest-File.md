@@ -90,6 +90,39 @@ These fields should be formatted as follows:
 }
 ```
 
+# `customUserAgent` ![Introduced 2023.02](https://img.shields.io/badge/Introduced-2023.02-blue)
+> **Note:** This field is optional, feel free to omit it if you don't need it.
+
+The `customUserAgent` field takes a string that represents a browser's user agent. This string will be passed to the web server when making a request from the rendered Winsert. This can be useful to force a website to display the mobile version of a page, which is friendlier to the sidebar's layout. see here for [more information on user agents](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent)
+
+**example so far:**
+```json
+{
+  "displayName": "Your Winsert Name",
+  "version": "0.1",
+  "developerName": "Your Name Here",
+  "description": "This is a short description of this Winsert",
+  "mainURL": "https://example.com/",
+  "sidebar": {
+    "color": "#9900ff",
+    "size": 3
+  },
+  "inject": {
+    "document": "index.html",
+    "script": [
+      "payload.js"
+    ],
+    "style": [
+      "style.css",
+      "more_styles.css"
+    ]
+  }
+  "customUserAgent": "Mozilla/5.0 (platform; rv:geckoversion) Gecko/geckotrail Firefox/firefoxversion"
+}
+```
+
+**
+
 # `exposeAddons`
 The `exposeAddons` field takes an array of special options that will cause certain special data to be exposed on the `window.Winside.addons` object and in some cases, certain styles and scripts to run automatically. In most cases, you will likely not need this data, in which case you should use an empty array: `exposeAddons: []`.
 
@@ -97,7 +130,7 @@ Currently the only other acceptable option to put in this array is `"winsideAsse
 
 > **Note:** Using an `exposeAddons` option without fully understanding it may cause your Winsert to exhibit unexpected behaviour.
 
-**Final Example:**
+**complete example:**
 ```json
 {
   "displayName": "Your Winsert Name",
@@ -119,6 +152,7 @@ Currently the only other acceptable option to put in this array is `"winsideAsse
       "more_styles.css"
     ]
   },
+  "customUserAgent": "Mozilla/5.0 (platform; rv:geckoversion) Gecko/geckotrail Firefox/firefoxversion",
   "exposeAddons": []
 }
 ```
@@ -126,3 +160,11 @@ Currently the only other acceptable option to put in this array is `"winsideAsse
 ***
 
 **[⯇Previous: Winsert Structure Overview](https://github.com/Spatchy/Winside/wiki/Winsert-Structure-Overview/) | [Next: Injectable Content Overview⯈](https://github.com/Spatchy/Winside/wiki/Injectable-Content-Overview)**
+
+***
+
+<details>
+<summary><h6>Previous Versions of This Page</h6></summary>
+
+[2023.01](https://github.com/Spatchy/Winside/wiki/The-Manifest-File/14d51434953661930e3246f752d4f7a348290ee9)
+</details>
