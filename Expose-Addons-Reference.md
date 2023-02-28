@@ -6,7 +6,7 @@
 Addons are a collection of special options that can be optionally exposed in a Winsert by passing specific strings in the `exposeAddons` array in the Winsert's `manifest.json`. These options are intended to give a Winsert access to certain additional data in various ways: both through the `window.Winside.addons` object and by injecting CSS and JavaScript directly at runtime.
 
 # Reference
-### `winsideAssets` ![Introduced:2023.01](https://img.shields.io/badge/Introduced-2023.01-blue) ![Broken:2023.01](https://img.shields.io/badge/Broken-2023.01-yellow)
+### `winsideAssets` ![Introduced:2023.01](https://img.shields.io/badge/Introduced-2023.01-blue) ![Broken:2023.01](https://img.shields.io/badge/Broken-2023.01-yellow) ![Fixed:2023.02](https://img.shields.io/badge/Fixed-2023.02-green)
 **Purpose:** This option exposes assets used by Winside itself so they are available for use in Winserts. This includes the logo vector and the [Questrial font](https://fonts.google.com/specimen/Questrial).
 * Exposed on `window.Winside.addons.winsideAssets`:
   * `.logoSvg`: <_svg xml string_> | A string containing the XML data for an SVG vector image of the Winside logo. The string has been modified to replace inline styles with CSS class names for use with the injected companion stylesheet.
