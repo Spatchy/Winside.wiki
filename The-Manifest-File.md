@@ -90,10 +90,10 @@ These fields should be formatted as follows:
 }
 ```
 
-# `customUserAgent` ![Introduced 2023.02](https://img.shields.io/badge/Introduced-2023.02-blue)
+# `userAgent` ![Introduced 2023.02](https://img.shields.io/badge/Introduced-2023.02-blue)
 > **Note:** This field is optional, feel free to omit it if you don't need it.
 
-The `customUserAgent` field takes a string that represents a browser's user agent. This string will be passed to the web server when making a request from the rendered Winsert. This can be useful to force a website to display the mobile version of a page, which is friendlier to the sidebar's layout. see here for [more information on user agents](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent)
+The `userAgent` field takes a string that represents a browser's user agent. This string will be passed to the web server when making a request from the rendered Winsert. This can be useful to force a website to display the mobile version of a page, which is friendlier to the sidebar's layout. see here for [more information on user agents](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent)
 
 **example so far:**
 ```json
@@ -117,7 +117,7 @@ The `customUserAgent` field takes a string that represents a browser's user agen
       "more_styles.css"
     ]
   }
-  "customUserAgent": "Mozilla/5.0 (platform; rv:geckoversion) Gecko/geckotrail Firefox/firefoxversion"
+  "userAgent": "Mozilla/5.0 (platform; rv:geckoversion) Gecko/geckotrail Firefox/firefoxversion"
 }
 ```
 
@@ -152,7 +152,7 @@ Currently the only other acceptable option to put in this array is `"winsideAsse
       "more_styles.css"
     ]
   },
-  "customUserAgent": "Mozilla/5.0 (platform; rv:geckoversion) Gecko/geckotrail Firefox/firefoxversion",
+  "userAgent": "Mozilla/5.0 (platform; rv:geckoversion) Gecko/geckotrail Firefox/firefoxversion",
   "exposeAddons": []
 }
 ```
