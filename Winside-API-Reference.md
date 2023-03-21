@@ -10,7 +10,7 @@ The Winside API is a collection of functions exposed to a Winsert on the `window
 # Reference
 
 ### getAppVersion ![Introduced:2023.02](https://img.shields.io/badge/Introduced-2023.02-blue)
-`window.WinsertAPI.getAppVersion()`
+`window.WinsideAPI.getAppVersion()`
 
 Will return the version of Winside being used
 
@@ -21,7 +21,7 @@ Will return the version of Winside being used
 ***
 
 ### openLinkInBrowser ![Introduced:2023.01](https://img.shields.io/badge/Introduced-2023.01-blue)
-`window.WinsertAPI.openLinkInBrowser(url)`
+`window.WinsideAPI.openLinkInBrowser(url)`
 
 Will open the given url in the user's default browser. (The sidebar will not be closed)
 
@@ -33,7 +33,7 @@ Will open the given url in the user's default browser. (The sidebar will not be 
 ***
 
 ### requestPermission ![Introduced:2023.02](https://img.shields.io/badge/Introduced-2023.02-blue)
-`window.WinsertAPI.requestPermission(winsertId, permission)`
+`window.WinsideAPI.requestPermission(winsertId, permission)`
 
 From Winside version 2023.02 onwards, some API endpoints now require requesting permission from the user before they can be used. Calling this endpoint will prompt the user to either grant or deny the permission.
 
@@ -46,7 +46,7 @@ From Winside version 2023.02 onwards, some API endpoints now require requesting 
 ***
 
 ### keepOpenInBackground ![Introduced:2023.02](https://img.shields.io/badge/Introduced-2023.02-blue)
-`window.WinsertAPI.keepOpenInBackground(winsertId)`
+`window.WinsideAPI.keepOpenInBackground(winsertId)`
 
 Tell Winside to keep the rendered Winsert running in the background when the sidebar is closed
 
@@ -59,7 +59,7 @@ Tell Winside to keep the rendered Winsert running in the background when the sid
 ***
 
 ### cancelKeepOpenInBackground ![Introduced:2023.02](https://img.shields.io/badge/Introduced-2023.02-blue)
-`window.WinsertAPI.cancelKeepOpenInBackground(winsertId, killIfInBackground)`
+`window.WinsideAPI.cancelKeepOpenInBackground(winsertId, killIfInBackground)`
 
 Tell Winside to no longer keep the Winsert running in the background when the sidebar is closed. The Winsert can be killed immediately or when next opened and closed from the sidebar.
 
@@ -73,7 +73,7 @@ Tell Winside to no longer keep the Winsert running in the background when the si
 ***
 
 ### sendNotification ![Introduced:2023.02](https://img.shields.io/badge/Introduced-2023.02-blue)
-`window.WinsertAPI.sendNotification(winsertId, title, body)`
+`window.WinsideAPI.sendNotification(winsertId, title, body)`
 
 Send a desktop notification via Windows Action Center
 
