@@ -1,3 +1,26 @@
+# Release 2023.3.0
+- Meta
+  - Changed version scheme to be semvar compatible
+- New exe installer
+  - Winside can now be installed with an installer built with electron forge using squirrel.windows
+  - Winside now launches automatically at login and stays open in the background
+- Update detection
+  - Winside now checks for updates at launch, when the settings window is opened and every 6 hours while running
+  - A notification is sent when an update is detected
+- Settings Window
+  - Added color picker for choosing the custom accent color
+  - a panel will be displayed in the General tab when an update is available
+- Notifications
+  - HTML5 web notifications are now intercepted automatically
+    - They are re-broadcast via Winside's own notifications system if permission has been granted
+  - Click handlers
+    - Clicking a notification now opens the Winsert the notification was sent from
+- Bug Fixes
+  - fixed custom user agent not being correctly set in serviceWorkers
+  - removed the default Windows menu bar on settings page
+  - fixed permissins prompt reappearing even if permission is granted
+  - fixed "0 permissions granted" message displayed on Winserts in Settings
+
 # Release 2023.02
 - Sidebar
   - Now observes all settings
