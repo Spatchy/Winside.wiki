@@ -77,6 +77,8 @@ Tell Winside to no longer keep the Winsert running in the background when the si
 
 Send a desktop notification via Windows Action Center
 
+> **Note:** As of 2023.3.0 HTML5 web notifications are now intercepted and treated as if they called this endpoint. This means they will only be shown if the `sendNotifications` permission is granted.
+
 * **Required Permissions:**
   * `sendNotifications`
 * **Params:**
